@@ -10213,6 +10213,10 @@ defined_text = {
 		localization_key = STATE_274_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_274_CREOLE
+	}
+	text = {
 		localization_key = STATE_274 #Gold Coast
 	}
 }
@@ -10746,6 +10750,10 @@ defined_text = {
 		localization_key = STATE_296_ARABIC
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_296_CREOLE
+	}
+	text = {
 		localization_key = STATE_296 #Portuguese Guinea
 	}
 }
@@ -10776,6 +10784,10 @@ defined_text = {
 		localization_key = STATE_297_PORTUGUESE
 	}	
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_297_CREOLE
+	}
+	text = {
 		localization_key = STATE_297 #Rio Muni
 	}
 }
@@ -10788,6 +10800,10 @@ defined_text = {
 	text = {
 		trigger = { is_german_speaking_tag = yes }
 		localization_key = STATE_298_GERMAN #Pfefferküste
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_298_CREOLE
 	}
 	text = {
 		localization_key = STATE_298 #Liberia
@@ -10931,6 +10947,10 @@ defined_text = {
 	text = {
 		trigger = { is_danish = yes }
 		localization_key = STATE_308_DANISH
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_308_CREOLE
 	}
 	text = {
 		localization_key = STATE_308 #Leeward Islands
@@ -13429,10 +13449,6 @@ defined_text = {
 		localization_key = STATE_379_HAWAIIAN
 	}
 	text = {
-		trigger = { is_using_creole = yes }
-		localization_key = STATE_379_CREOLE
-	}
-	text = {
 		localization_key = STATE_379 #Nevada
 	}
 }
@@ -14150,6 +14166,10 @@ defined_text = {
 	text = {
 		trigger = { is_hawaii = yes }
 		localization_key = STATE_394_HAWAIIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_394_CREOLE
 	}
 	text = {
 		localization_key = STATE_394 #Western Wisconsin
@@ -16353,6 +16373,10 @@ defined_text = {
 		localization_key = STATE_463_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_463_CREOLE
+	}
+	text = {
 		localization_key = STATE_463 #Southeast Alaska
 	}
 }
@@ -17799,6 +17823,10 @@ defined_text = {
 		localization_key = STATE_538_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_538_CREOLE
+	}
+	text = {
 		localization_key = STATE_538 #Tshuapa
 	}
 }
@@ -17825,6 +17853,10 @@ defined_text = {
 	text = {
 		trigger = { is_romance_speaking_tag = yes }
 		localization_key = STATE_540_PORTUGUESE
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_540_CREOLE
 	}
 	text = {
 		localization_key = STATE_540 #Loanda
@@ -17938,6 +17970,14 @@ defined_text = {
 }
 defined_text = {
 	name = GetStateName_546
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_546
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_546_CREOLE
+	}
 	text = {
 		localization_key = STATE_546 #Dodoma
 	}
@@ -18219,6 +18259,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_558_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_558_CREOLE
 	}
 	text = {
 		localization_key = STATE_558 #Southern Nigeria
@@ -20827,6 +20871,10 @@ defined_text = {
 		localization_key = STATE_629_JEWISH
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_629_CREOLE
+	}
+	text = {
 		localization_key = STATE_629 #Hawaii
 	}
 }
@@ -21682,6 +21730,10 @@ defined_text = {
 		localization_key = STATE_660_FRENCH #Oubangui-Chari
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_660_CREOLE
+	}
+	text = {
 		localization_key = STATE_660 #Ubangi-Shari
 	}
 }
@@ -21740,6 +21792,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_662_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_662_CREOLE
 	}
 	text = {
 		localization_key = STATE_662 #Northern Nigeria
@@ -22411,6 +22467,10 @@ defined_text = {
 		localization_key = STATE_692_DANISH
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_692_CREOLE
+	}
+	text = {
 		localization_key = STATE_692 #Windward Islands
 	}
 }
@@ -22483,6 +22543,10 @@ defined_text = {
 	text = {
 		trigger = { is_danish = yes }
 		localization_key = STATE_695_DANISH
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_695_CREOLE
 	}
 	text = {
 		localization_key = STATE_695 #Curaçao
@@ -22580,6 +22644,10 @@ defined_text = {
 	text = {
 		trigger = { is_arab_tag = yes }
 		localization_key = STATE_700_ARABIC
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_700_CREOLE
 	}
 	text = {
 		localization_key = STATE_700 #Sierra Leone
@@ -23045,6 +23113,10 @@ defined_text = {
 			}
 		}
 		localization_key = STATE_718_FRENCH #Uele
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_718_CREOLE
 	}
 	text = {
 		localization_key = STATE_718 #Welle
@@ -25737,6 +25809,10 @@ defined_text = {
 		localization_key = STATE_797_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_797_CREOLE
+	}
+	text = {
 		localization_key = STATE_797 #San Francisco
 	}
 }
@@ -25777,6 +25853,10 @@ defined_text = {
 	text = {
 		trigger = { is_hawaii = yes }
 		localization_key = STATE_798_HAWAIIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_798_CREOLE
 	}
 	text = {
 		localization_key = STATE_798 #Los Angeles
@@ -26042,6 +26122,10 @@ defined_text = {
 		localization_key = STATE_806_ARABIC
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_806_CREOLE
+	}
+	text = {
 		localization_key = STATE_806 #Guinea
 	}
 }
@@ -26073,6 +26157,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_807_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_807_CREOLE
 	}
 	text = {
 		localization_key = STATE_807 #Ivory Coast
@@ -26403,6 +26491,10 @@ defined_text = {
 	text = {
 		trigger = { is_native_american = yes }
 		localization_key = STATE_818_NATIVE
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_818_CREOLE
 	}
 	text = {
 		localization_key = STATE_818 #Pondicherry
@@ -26867,6 +26959,10 @@ defined_text = {
 	text = {
 		trigger = { is_arab_tag = yes }
 		localization_key = STATE_834_ARABIC
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_834_CREOLE
 	}
 	text = {
 		localization_key = STATE_834 #Gambia
@@ -27828,6 +27924,10 @@ defined_text = {
 		localization_key = STATE_876_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_876_CREOLE
+	}
+	text = {
 		localization_key = STATE_876 #Dahomey
 	}
 }
@@ -27850,6 +27950,7 @@ defined_text = {
 				is_czechoslovak_tag = yes 
 				is_french_speaking_tag = yes
 				is_russian_speaking_tag = yes
+				is_using_creole = yes
 			}
 		}
 		localization_key = STATE_877_CZECH
@@ -27867,6 +27968,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_878_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_878_CREOLE
 	}
 	text = {
 		localization_key = STATE_878 #Hausaland
@@ -27974,6 +28079,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_881_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_881_CREOLE
 	}
 	text = {
 		localization_key = STATE_881 #Bas-Congo
@@ -28501,6 +28610,10 @@ defined_text = {
 		localization_key = STATE_899_GERMAN #Rowuma
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_899_CREOLE
+	}
+	text = {
 		localization_key = STATE_899 #Ruvuma
 	}
 }
@@ -28599,6 +28712,10 @@ defined_text = {
 	text = {
 		trigger = { is_german_speaking_tag = yes }
 		localization_key = STATE_905_GERMAN #Sansibar
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_905_CREOLE
 	}
 	text = {
 		localization_key = STATE_905 #Zanzibar
@@ -28762,6 +28879,14 @@ defined_text = {
 defined_text = {
 	name = GetStateName_913
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_913
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_913_CREOLE
+	}
+	text = {
 		localization_key = STATE_913 #Bornu
 	}
 }
@@ -28772,7 +28897,13 @@ defined_text = {
 		localization_key = STATE_914 #Cabinda
 	}
 	text = {
-		trigger = { is_german_speaking_tag = yes }
+		trigger = {
+			OR = {
+				is_german_speaking_tag = yes
+				is_russian_speaking_tag = yes
+				is_using_creole = yes
+			}
+		}
 		localization_key = STATE_914_GERMAN #Kabinda
 	}
 	text = {
@@ -28808,6 +28939,10 @@ defined_text = {
 		localization_key = STATE_916_PORTUGUESE #Congo Antigo
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_916_CREOLE
+	}
+	text = {
 		localization_key = STATE_916 #Old Congo
 	}
 }
@@ -28820,6 +28955,10 @@ defined_text = {
 	text = {
 		trigger = { is_romance_speaking_tag = yes }
 		localization_key = STATE_917_PORTUGUESE #Angola Meridional
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_917_CREOLE
 	}
 	text = {
 		localization_key = STATE_917 #Southern Angola
@@ -29016,6 +29155,10 @@ defined_text = {
 		localization_key = STATE_927_FRENCH
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_927_CREOLE
+	}
+	text = {
 		localization_key = STATE_927 #Douala
 	}
 }
@@ -29036,6 +29179,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_928_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_928_CREOLE
 	}
 	text = {
 		localization_key = STATE_928 #Middle Congo
@@ -29741,6 +29888,10 @@ defined_text = {
 		localization_key = STATE_949_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_949_CREOLE
+	}
+	text = {
 		localization_key = STATE_949 #Maniema
 	}
 }
@@ -29812,6 +29963,10 @@ defined_text = {
 		localization_key = STATE_952_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_952_CREOLE
+	}
+	text = {
 		localization_key = STATE_952 #Adamawa
 	}
 }
@@ -29828,6 +29983,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_953_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_953_CREOLE
 	}
 	text = {
 		localization_key = STATE_953 #Tekeland
@@ -29954,6 +30113,10 @@ defined_text = {
 		localization_key = STATE_959_PORTUGUESE #Angola Oriental
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_959_CREOLE
+	}
+	text = {
 		localization_key = STATE_959 #Eastern Angola
 	}
 }
@@ -30015,6 +30178,10 @@ defined_text = {
 			}
 		}
 		localization_key = STATE_962_GERMAN #Marua
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_962_CREOLE
 	}
 	text = {
 		localization_key = STATE_962 #Maroua
@@ -30091,11 +30258,23 @@ defined_text = {
 		localization_key = STATE_965_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_965_CREOLE
+	}
+	text = {
 		localization_key = STATE_965 #Dar-es-Salaam
 	}
 }
 defined_text = {
 	name = GetStateName_966
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_966
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_966_CREOLE
+	}
 	text = {
 		localization_key = STATE_966 #Chhatisgarh
 	}
@@ -30175,6 +30354,10 @@ defined_text = {
 		localization_key = STATE_970_PORTUGUESE #Mombaça
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_970_CREOLE
+	}
+	text = {
 		localization_key = STATE_970 #Mombasa
 	}
 }
@@ -30195,6 +30378,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_971_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_971_CREOLE
 	}
 	text = {
 		localization_key = STATE_971 #New Cameroon
@@ -30251,6 +30438,10 @@ defined_text = {
 		localization_key = STATE_974_FRENCH
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_974_CREOLE
+	}
+	text = {
 		localization_key = STATE_974 #Lower Sangha
 	}
 }
@@ -30273,6 +30464,10 @@ defined_text = {
 		localization_key = STATE_975_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_975_CREOLE
+	}
+	text = {
 		localization_key = STATE_975 #South Chad
 	}
 }
@@ -30287,6 +30482,10 @@ defined_text = {
 		localization_key = STATE_976_FRENCH
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_976_CREOLE
+	}
+	text = {
 		localization_key = STATE_976 #Kasai
 	}
 }
@@ -30299,6 +30498,10 @@ defined_text = {
 	text = {
 		trigger = { is_german_speaking_tag = yes }
 		localization_key = STATE_977_GERMAN #Kiwu
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_977_CREOLE
 	}
 	text = {
 		localization_key = STATE_977 #Kivu
@@ -31736,6 +31939,10 @@ defined_text = {
 		localization_key = STATE_1025_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1025_CREOLE
+	}
+	text = {
 		localization_key = STATE_1025 #Congo-Ubangi
 	}
 }
@@ -31752,6 +31959,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_1026_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1026_CREOLE
 	}
 	text = {
 		localization_key = STATE_1026 #Haut-Congo
@@ -33318,6 +33529,14 @@ defined_text = {
 defined_text = {
 	name = GetStateName_1078
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_1078
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1078_CREOLE
+	}
+	text = {
 		localization_key = STATE_1078 #Mabaruma
 	}
 }
@@ -33892,6 +34111,10 @@ defined_text = {
 	text = {
 		trigger = { is_hawaii = yes }
 		localization_key = STATE_1096_HAWAIIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1096_CREOLE
 	}
 	text = {
 		localization_key = STATE_1096 #Yaounde
@@ -35670,6 +35893,10 @@ defined_text = {
 		localization_key = STATE_1150_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1150_CREOLE
+	}
+	text = {
 		localization_key = STATE_1150
 	}
 }
@@ -36040,6 +36267,10 @@ defined_text = {
 		localization_key = STATE_1157_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1157_CREOLE
+	}
+	text = {
 		localization_key = STATE_1157
 	}
 }
@@ -36237,6 +36468,10 @@ defined_text = {
 		localization_key = STATE_1161_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1161_CREOLE
+	}
+	text = {
 		localization_key = STATE_1161 #Eastern New Mexico
 	}
 }
@@ -36383,6 +36618,10 @@ defined_text = {
 		localization_key = STATE_1164_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1164_CREOLE
+	}
+	text = {
 		localization_key = STATE_1164
 	}
 }
@@ -36418,6 +36657,10 @@ defined_text = {
 	text = {
 		trigger = { is_hawaii = yes }
 		localization_key = STATE_1165_HAWAIIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1165_CREOLE
 	}
 	text = {
 		localization_key = STATE_1165
@@ -36817,6 +37060,10 @@ defined_text = {
 		localization_key = STATE_1173_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1173_CREOLE
+	}
+	text = {
 		localization_key = STATE_1173
 	}
 }
@@ -36856,6 +37103,10 @@ defined_text = {
 	text = {
 		trigger = { is_hawaii = yes }
 		localization_key = STATE_1174_HAWAIIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1174_CREOLE
 	}
 	text = {
 		localization_key = STATE_1174
@@ -36902,6 +37153,10 @@ defined_text = {
 	text = {
 		trigger = { is_hawaii = yes }
 		localization_key = STATE_1175_HAWAIIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1175_CREOLE
 	}
 	text = {
 		localization_key = STATE_1175
@@ -36998,11 +37253,23 @@ defined_text = {
 		localization_key = STATE_1180_FRENCH
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1180_CREOLE
+	}
+	text = {
 		localization_key = STATE_1180
 	}
 }
 defined_text = {
 	name = GetStateName_1181
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_1181
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1181_CREOLE
+	}
 	text = {
 		localization_key = STATE_1181
 	}
@@ -37028,11 +37295,27 @@ defined_text = {
 defined_text = {
 	name = GetStateName_1183
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_1183
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1183_CREOLE
+	}
+	text = {
 		localization_key = STATE_1183
 	}
 }
 defined_text = {
 	name = GetStateName_1184
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_1184
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1184_CREOLE
+	}
 	text = {
 		localization_key = STATE_1184
 	}
@@ -37054,6 +37337,10 @@ defined_text = {
 	text = {
 		trigger = { is_german_speaking_tag = yes }
 		localization_key = STATE_1185_GERMAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1185_CREOLE
 	}
 	text = {
 		localization_key = STATE_1185
@@ -40975,6 +41262,10 @@ defined_text = {
 		localization_key = STATE_1321_CZECH
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1321_CREOLE
+	}
+	text = {
 		localization_key = STATE_1321
 	}
 }
@@ -41002,6 +41293,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_1322_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1322_CREOLE
 	}
 	text = {
 		localization_key = STATE_1322
@@ -41760,6 +42055,10 @@ defined_text = {
 		localization_key = STATE_1348_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1348_CREOLE
+	}
+	text = {
 		localization_key = STATE_1348 #Southcentral Alaska
 	}
 }
@@ -41813,6 +42112,10 @@ defined_text = {
 		localization_key = STATE_1349_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1349_CREOLE
+	}
+	text = {
 		localization_key = STATE_1349 #Southwest Alaska
 	}
 }
@@ -41864,6 +42167,10 @@ defined_text = {
 	text = {
 		trigger = { is_hawaii = yes }
 		localization_key = STATE_1350_HAWAIIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1350_CREOLE
 	}
 	text = {
 		localization_key = STATE_1350 #North Alaska
