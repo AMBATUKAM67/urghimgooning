@@ -17877,6 +17877,10 @@ defined_text = {
 		localization_key = STATE_541_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_541_CREOLE
+	}
+	text = {
 		localization_key = STATE_541 #Damaraland
 	}
 }
@@ -17929,6 +17933,10 @@ defined_text = {
 	text = {
 		trigger = { is_japanese_speaking_tag = yes }
 		localization_key = STATE_543_JAPANESE #Madagasukaru
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_543_CREOLE
 	}
 	text = {
 		localization_key = STATE_543 #Madagascar
@@ -18002,6 +18010,14 @@ defined_text = {
 }
 defined_text = {
 	name = GetStateName_548
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_548
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_548_CREOLE
+	}
 	text = {
 		localization_key = STATE_548 #Uganda
 	}
@@ -22754,6 +22770,10 @@ defined_text = {
 		localization_key = STATE_706_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_706_CREOLE
+	}
+	text = {
 		localization_key = STATE_706 #Reunion
 	}
 }
@@ -22774,6 +22794,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_707_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_707_CREOLE
 	}
 	text = {
 		localization_key = STATE_707 #Mauritius
@@ -22802,6 +22826,10 @@ defined_text = {
 		localization_key = STATE_708_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_708_CREOLE
+	}
+	text = {
 		localization_key = STATE_708 #Comoros
 	}
 }
@@ -22821,7 +22849,11 @@ defined_text = {
 	}
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
-		localization_key = STATE_709_RUSSIAN #Dzhungariya
+		localization_key = STATE_709_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_709_CREOLE
 	}
 	text = {
 		localization_key = STATE_709 #Seychelles
@@ -26333,6 +26365,10 @@ defined_text = {
 		localization_key = STATE_813_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_813_CREOLE
+	}
+	text = {
 		localization_key = STATE_813 #South Zambesia
 	}
 }
@@ -27778,11 +27814,23 @@ defined_text = {
 		localization_key = STATE_869_GERMAN #Ruanda
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_869_CREOLE
+	}
+	text = {
 		localization_key = STATE_869 #Rwanda
 	}
 }
 defined_text = {
 	name = GetStateName_870
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_870
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_870_CREOLE
+	}
 	text = {
 		localization_key = STATE_870 #Urundi
 	}
@@ -27808,6 +27856,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_871_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_871_CREOLE
 	}
 	text = {
 		localization_key = STATE_871 #Nyasaland
@@ -30021,6 +30073,10 @@ defined_text = {
 		localization_key = STATE_955_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_955_CREOLE
+	}
+	text = {
 		localization_key = STATE_955 #Eastern Zambezia
 	}
 }
@@ -30045,6 +30101,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_956_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_956_CREOLE
 	}
 	text = {
 		localization_key = STATE_956 #Northern Zambesia
@@ -30073,6 +30133,10 @@ defined_text = {
 		localization_key = STATE_957_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_957_CREOLE
+	}
+	text = {
 		localization_key = STATE_957 #South-Western Rhodesia
 	}
 }
@@ -30097,6 +30161,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_958_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_958_CREOLE
 	}
 	text = {
 		localization_key = STATE_958 #South-Eastern Rhodesia
@@ -30230,6 +30298,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_964_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_964_CREOLE
 	}
 	text = {
 		localization_key = STATE_964 #Ovambo & Omaheke
@@ -36710,6 +36782,10 @@ defined_text = {
 		localization_key = STATE_1166_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1166_CREOLE
+	}
+	text = {
 		localization_key = STATE_1166
 	}
 }
@@ -37194,6 +37270,10 @@ defined_text = {
 		localization_key = STATE_1177_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1177_CREOLE
+	}
+	text = {
 		localization_key = STATE_1177
 	}
 }
@@ -37212,6 +37292,10 @@ defined_text = {
 		localization_key = STATE_1178_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1178_CREOLE
+	}
+	text = {
 		localization_key = STATE_1178
 	}
 }
@@ -37228,6 +37312,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = STATE_1179_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = STATE_1179_CREOLE
 	}
 	text = {
 		localization_key = STATE_1179

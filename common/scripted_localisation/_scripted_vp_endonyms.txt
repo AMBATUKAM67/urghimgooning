@@ -7488,6 +7488,14 @@ defined_text = {
 defined_text = {
 	name = GetVictoryPointName_1939
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_1939
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_1939_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_1939
 	}
 }
@@ -8743,6 +8751,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_2207_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_2207_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_2207
 	}
 }
@@ -8774,6 +8786,14 @@ defined_text = {
 }
 defined_text = {
 	name = GetVictoryPointName_2220
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_2220
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_2220_CREOLE
+	}
 	text = {
 		localization_key = VICTORY_POINTS_2220
 	}
@@ -17124,6 +17144,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_5128_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_5128_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_5128
 	}
 }
@@ -17386,6 +17410,10 @@ defined_text = {
 	text = {
 		trigger = { is_romance_speaking_tag = yes }
 		localization_key = VICTORY_POINTS_5199_PORTUGUESE
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_5199_CREOLE
 	}
 	text = {
 		localization_key = VICTORY_POINTS_5199
@@ -22684,6 +22712,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_7088_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_7088_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_7088
 	}
 }
@@ -26557,6 +26589,14 @@ defined_text = {
 }
 defined_text = {
 	name = GetVictoryPointName_8136
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_8136
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_8136_CREOLE
+	}
 	text = {
 		localization_key = VICTORY_POINTS_8136
 	}
@@ -42974,6 +43014,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_12341_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_12341_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_12341
 	}
 }
@@ -46009,6 +46053,14 @@ defined_text = {
 defined_text = {
 	name = GetVictoryPointName_12989
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_12989
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_12989_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_12989
 	}
 }
@@ -46953,6 +47005,14 @@ defined_text = {
 defined_text = {
 	name = GetVictoryPointName_13385
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_13385
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_13385_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_13385
 	}
 }
@@ -46965,6 +47025,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = VICTORY_POINTS_13388_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_13388_CREOLE
 	}
 	text = {
 		localization_key = VICTORY_POINTS_13388
@@ -47476,6 +47540,14 @@ defined_text = {
 defined_text = {
 	name = GetVictoryPointName_13529
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_13529
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_13529_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_13529
 	}
 }
@@ -47798,6 +47870,14 @@ defined_text = {
 }
 defined_text = {
 	name = GetVictoryPointName_13648
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_13648
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_13648_CREOLE
+	}
 	text = {
 		localization_key = VICTORY_POINTS_13648
 	}
@@ -48462,8 +48542,8 @@ defined_text = {
 		localization_key = VICTORY_POINTS_13831
 	}
 	text = {
-		trigger = { is_amharic_speaking = yes }
-		localization_key = VICTORY_POINTS_13831_AMHARIC
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_13831_CREOLE
 	}
 	text = {
 		localization_key = VICTORY_POINTS_13831
@@ -52251,6 +52331,14 @@ defined_text = {
 defined_text = {
 	name = GetVictoryPointName_3854
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_3854
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_3854_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_3854
 	}
 }
@@ -53754,6 +53842,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = VICTORY_POINTS_5185_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_5185_CREOLE
 	}
 	text = {
 		localization_key = VICTORY_POINTS_5185
@@ -60142,6 +60234,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_12552_HAWAIIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_12552_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_12552
 	}
 }
@@ -60739,6 +60835,14 @@ defined_text = {
 }
 defined_text = {
 	name = GetVictoryPointName_13368
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_13368
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_13368_CREOLE
+	}
 	text = {
 		localization_key = VICTORY_POINTS_13368
 	}
@@ -61858,6 +61962,14 @@ defined_text = {
 defined_text = {
 	name = GetVictoryPointName_14229
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_14229
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_14229_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_14229
 	}
 }
@@ -62030,6 +62142,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_14406_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_14406_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_14406
 	}
 }
@@ -62053,6 +62169,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_14412_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_14412_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_14412
 	}
 }
@@ -62065,6 +62185,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = VICTORY_POINTS_14434_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_14434_CREOLE
 	}
 	text = {
 		localization_key = VICTORY_POINTS_14434
@@ -62145,6 +62269,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_14475_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_14475_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_14475
 	}
 }
@@ -62161,6 +62289,10 @@ defined_text = {
 	text = {
 		trigger = { is_german_speaking_tag = yes }
 		localization_key = VICTORY_POINTS_14512_GERMAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_14512_CREOLE
 	}
 	text = {
 		localization_key = VICTORY_POINTS_14512
@@ -62181,6 +62313,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_14521_GERMAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_14521_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_14521
 	}
 }
@@ -62193,6 +62329,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = VICTORY_POINTS_14569_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_14569_CREOLE
 	}
 	text = {
 		localization_key = VICTORY_POINTS_14569
@@ -63523,6 +63663,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_15080_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15080_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_15080
 	}
 }
@@ -63563,11 +63707,23 @@ defined_text = {
 		localization_key = VICTORY_POINTS_15141_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15141_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_15141
 	}
 }
 defined_text = {
 	name = GetVictoryPointName_15143
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_15143
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15143_CREOLE
+	}
 	text = {
 		localization_key = VICTORY_POINTS_15143
 	}
@@ -63580,6 +63736,14 @@ defined_text = {
 }
 defined_text = {
 	name = GetVictoryPointName_15150
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_15150
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15150_CREOLE
+	}
 	text = {
 		localization_key = VICTORY_POINTS_15150
 	}
@@ -63595,6 +63759,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_15152_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15152_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_15152
 	}
 }
@@ -63607,6 +63775,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = VICTORY_POINTS_15153_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15153_CREOLE
 	}
 	text = {
 		localization_key = VICTORY_POINTS_15153
@@ -63702,11 +63874,23 @@ defined_text = {
 		localization_key = VICTORY_POINTS_15255_RUSSIAN
 	}
 	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15255_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_15255
 	}
 }
 defined_text = {
 	name = GetVictoryPointName_15262
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_15262
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15262_CREOLE
+	}
 	text = {
 		localization_key = VICTORY_POINTS_15262
 	}
@@ -63844,6 +64028,14 @@ defined_text = {
 defined_text = {
 	name = GetVictoryPointName_15449
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_15449
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15449_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_15449
 	}
 }
@@ -63880,6 +64072,14 @@ defined_text = {
 defined_text = {
 	name = GetVictoryPointName_15532
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_15532
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15532_CREOLE
+	}
+	text = {
 		localization_key = VICTORY_POINTS_15532
 	}
 }
@@ -63914,14 +64114,6 @@ defined_text = {
 defined_text = {
 	name = GetVictoryPointName_15557
 	text = {
-		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
-		localization_key = VICTORY_POINTS_15557
-	}
-	text = {
-		trigger = { is_using_creole = yes }
-		localization_key = VICTORY_POINTS_15557_CREOLE
-	}
-	text = {
 		localization_key = VICTORY_POINTS_15557
 	}
 }
@@ -63940,6 +64132,10 @@ defined_text = {
 	text = {
 		trigger = { is_russian_speaking_tag = yes }
 		localization_key = VICTORY_POINTS_15593_RUSSIAN
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15593_CREOLE
 	}
 	text = {
 		localization_key = VICTORY_POINTS_15593
@@ -64031,6 +64227,14 @@ defined_text = {
 }
 defined_text = {
 	name = GetVictoryPointName_15577
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = VICTORY_POINTS_15577
+	}
+	text = {
+		trigger = { is_using_creole = yes }
+		localization_key = VICTORY_POINTS_15577_CREOLE
+	}
 	text = {
 		localization_key = VICTORY_POINTS_15577
 	}
