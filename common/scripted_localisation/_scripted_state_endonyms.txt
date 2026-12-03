@@ -8095,10 +8095,6 @@ defined_text = {
 defined_text = {
 	name = GetStateName_217
 	text = {
-		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
-		localization_key = STATE_217
-	}
-	text = {
 		trigger = { 
 			has_country_flag = soviet_speaking_tag 
 			217 = { has_state_flag = renamed_state_trotsky }
@@ -8119,6 +8115,10 @@ defined_text = {
 			SOV_zhdanov_in_power = yes
 		}
 		localization_key = STATE_217_RYKOV
+	}
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_217
 	}
 	text = {
 		trigger = { is_german_speaking_tag = yes }
@@ -8197,7 +8197,7 @@ defined_text = {
 		trigger = { 
 			219 = { has_state_flag = renamed_state_tsentrograd }
 			has_country_leader = {
-				name = "Andrei Zhdanov"
+				name = "Andrey Zhdanov"
 				ruling_only = yes
 			}
 		}
@@ -8560,7 +8560,7 @@ defined_text = {
 		trigger = { 
 			228 = { has_state_flag = zhdanov_renamed }
 			has_country_leader = {
-				name = "Andrei Zhdanov"
+				name = "Andrey Zhdanov"
 				ruling_only = yes
 			}
 		}
@@ -8983,18 +8983,18 @@ defined_text = {
 defined_text = {
 	name = GetStateName_239
 	text = {
-		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
-		localization_key = STATE_239
-	}
-	text = {
 		trigger = { 
 			has_country_leader = {
-				name = "Andrei Zhdanov"
+				name = "Andrey Zhdanov"
 				ruling_only = yes
 			}
 			239 = { has_state_flag = renamed_state_rykov }
 		}
 		localization_key = STATE_239_RYKOV
+	}
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_239
 	}
 	text = {
 		trigger = { is_german_speaking_tag = yes }
@@ -21527,7 +21527,7 @@ defined_text = {
 		trigger = { 
 			653 = { has_state_flag = renamed_state_zhdanovgrad } 
 			has_country_leader = {
-				name = "Andrei Zhdanov"
+				name = "Andrey Zhdanov"
 				ruling_only = yes
 			}
 		}
