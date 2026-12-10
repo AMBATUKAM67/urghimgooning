@@ -3505,6 +3505,10 @@ defined_text = {
 		localization_key = STATE_85_SOUTH_AFRICAN #Lesotho
 	}
 	text = {
+		trigger = { is_evil_gay_boer = yes }
+		localization_key = STATE_85_AFRIKAANS
+	}
+	text = {
 		localization_key = STATE_85 #Basutoland
 	}
 }
@@ -17881,6 +17885,10 @@ defined_text = {
 		localization_key = STATE_541_CREOLE
 	}
 	text = {
+		trigger = { is_evil_gay_boer = yes }
+		localization_key = STATE_541_AFRIKAANS
+	}
+	text = {
 		localization_key = STATE_541 #Damaraland
 	}
 }
@@ -17909,6 +17917,13 @@ defined_text = {
 			has_completed_focus = SAF_stellaland_affairs_act
 		}
 		localization_key = STATE_542_BOER #Stellaland
+	}
+	text = {
+		trigger = {
+			is_evil_gay_boer = yes
+			NOT = { has_completed_focus = SAF_stellaland_affairs_act }
+		}
+		localization_key = STATE_542_AFRIKAANS
 	}
 	text = {
 		localization_key = STATE_542 #Bechuanaland
@@ -17971,6 +17986,10 @@ defined_text = {
 			has_completed_focus = SAF_native_republic
 		}
 		localization_key = STATE_545_SOUTH_AFRICAN #Munhumutapa
+	}
+	text = {
+		trigger = { is_evil_gay_boer = yes }
+		localization_key = STATE_545_AFRIKAANS
 	}
 	text = {
 		localization_key = STATE_545 #Rhodesia
@@ -22267,6 +22286,14 @@ defined_text = {
 }
 defined_text = {
 	name = GetStateName_681
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_681
+	}
+	text = {
+		trigger = { is_evil_gay_boer = yes }
+		localization_key = STATE_681_AFRIKAANS
+	}
 	text = {
 		localization_key = STATE_681 #Western Cape
 	}
@@ -29890,11 +29917,27 @@ defined_text = {
 defined_text = {
 	name = GetStateName_945
 	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_945
+	}
+	text = {
+		trigger = { is_evil_gay_boer = yes }
+		localization_key = STATE_945_AFRIKAANS
+	}
+	text = {
 		localization_key = STATE_945 #Northern Cape
 	}
 }
 defined_text = {
 	name = GetStateName_946
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_946
+	}
+	text = {
+		trigger = { is_evil_gay_boer = yes }
+		localization_key = STATE_946_AFRIKAANS
+	}
 	text = {
 		localization_key = STATE_946 #Eastern Cape
 	}
@@ -30302,6 +30345,10 @@ defined_text = {
 	text = {
 		trigger = { is_using_creole = yes }
 		localization_key = STATE_964_CREOLE
+	}
+	text = {
+		trigger = { is_evil_gay_boer = yes }
+		localization_key = STATE_964_AFRIKAANS
 	}
 	text = {
 		localization_key = STATE_964 #Ovambo & Omaheke
@@ -34534,6 +34581,10 @@ defined_text = {
 		localization_key = STATE_1105_ITALIAN
 	}
 	text = {
+		trigger = { is_czechoslovak_tag = yes }
+		localization_key = STATE_1105_CZECH
+	}
+	text = {
 		localization_key = STATE_1105
 	}
 }
@@ -37252,6 +37303,10 @@ defined_text = {
 		localization_key = STATE_1176
 	}
 	text = {
+		trigger = { is_evil_gay_boer = yes }
+		localization_key = STATE_1176_AFRIKAANS
+	}
+	text = {
 		localization_key = STATE_1176
 	}
 }
@@ -38004,7 +38059,12 @@ defined_text = {
 		localization_key = STATE_1206_SLOVENIAN
 	}
 	text = {
-		trigger = { is_south_slavic_speaking_tag = yes }
+		trigger = {
+			OR = {
+				is_south_slavic_speaking_tag = yes
+				is_czechoslovak_tag = yes
+			}
+		}
 		localization_key = STATE_1206_CROATIAN
 	}
 	text = {
@@ -38026,10 +38086,6 @@ defined_text = {
 	text = {
 		trigger = { is_bulgaria = yes }
 		localization_key = STATE_1206_BULGARIAN
-	}
-	text = {
-		trigger = { is_hungarian_speaking_tag = yes }
-		localization_key = STATE_1206_HUNGARIAN
 	}
 	text = {
 		localization_key = STATE_1206
@@ -39958,6 +40014,10 @@ defined_text = {
 	text = {
 		trigger = { is_hungarian_speaking_tag = yes }
 		localization_key = STATE_1270_HUNGARIAN
+	}
+	text = {
+		trigger = { is_czechoslovak_tag = yes }
+		localization_key = STATE_1270_CZECH
 	}
 	text = {
 		localization_key = STATE_1270

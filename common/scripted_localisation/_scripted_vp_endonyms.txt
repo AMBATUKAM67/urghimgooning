@@ -31258,6 +31258,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_9809_HUNGARIAN
 	}
 	text = {
+		trigger = { is_czechoslovak_tag = yes }
+		localization_key = VICTORY_POINTS_9809_CZECH
+	}
+	text = {
 		localization_key = VICTORY_POINTS_9809
 	}
 }
@@ -44319,6 +44323,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_12589
 	}
 	text = {
+		trigger = { is_evil_gay_boer = yes }
+		localization_key = VICTORY_POINTS_12589_AFRIKAANS
+	}
+	text = {
 		localization_key = VICTORY_POINTS_12589
 	}
 }
@@ -48383,6 +48391,10 @@ defined_text = {
 			has_completed_focus = SAF_native_republic
 		}
 		localization_key = VICTORY_POINTS_13764_SOUTH_AFRICAN
+	}
+	text = {
+		trigger = { is_evil_gay_boer = yes }
+		localization_key = VICTORY_POINTS_13764_AFRIKAANS
 	}
 	text = {
 		localization_key = VICTORY_POINTS_13764
@@ -54704,6 +54716,10 @@ defined_text = {
 	text = {
 		trigger = { is_greek_tag = yes }
 		localization_key = VICTORY_POINTS_6611_GREEK
+	}
+	text = {
+		trigger = { is_czechoslovak_tag = yes }
+		localization_key = VICTORY_POINTS_6611_CZECH
 	}
 	text = {
 		localization_key = VICTORY_POINTS_6611
@@ -61310,7 +61326,12 @@ defined_text = {
 		localization_key = VICTORY_POINTS_13826_SLOVENIAN
 	}
 	text = {
-		trigger = { is_south_slavic_speaking_tag = yes }
+		trigger = {
+			OR = {
+				is_south_slavic_speaking_tag = yes
+				is_czechoslovak_tag = yes
+			}
+		}
 		localization_key = VICTORY_POINTS_13826_CROATIAN
 	}
 	text = {
@@ -62315,6 +62336,10 @@ defined_text = {
 	text = {
 		trigger = { is_using_creole = yes }
 		localization_key = VICTORY_POINTS_14521_CREOLE
+	}
+	text = {
+		trigger = { is_evil_gay_boer = yes }
+		localization_key = VICTORY_POINTS_14521_AFRIKAANS
 	}
 	text = {
 		localization_key = VICTORY_POINTS_14521

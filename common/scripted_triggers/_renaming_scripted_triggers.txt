@@ -2030,6 +2030,11 @@ is_armenian = {
 # is_cantonesing = {
 # 	original_tag = GXC
 # }
+is_evil_gay_boer = {
+	original_tag = SAF
+	has_completed_focus = SAF_proclaim_the_republic
+	has_cosmetic_tag = SAF_republic
+}
 #################
 is_german_imposed_tag = { 
 	AND = {
@@ -2241,6 +2246,10 @@ is_english_imposed_tag = {
 								is_german_speaking_tag = no
 								is_czechoslovak_tag = no
 							}
+						}
+						AND = {
+							original_tag = SAF
+							is_evil_gay_boer = yes
 						}
 						original_tag = IRE
 					}
