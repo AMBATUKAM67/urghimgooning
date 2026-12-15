@@ -3491,10 +3491,6 @@ defined_text = {
 defined_text = {
 	name = GetStateName_85
 	text = {
-		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
-		localization_key = STATE_85 #Basutoland
-	}
-	text = {
 		trigger = {
 			OR = {
 				original_tag = SAF
@@ -3503,6 +3499,10 @@ defined_text = {
 			has_completed_focus = SAF_native_republic
 		}
 		localization_key = STATE_85_SOUTH_AFRICAN #Lesotho
+	}
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_85 #Basutoland
 	}
 	text = {
 		trigger = { is_evil_gay_boer = yes }
@@ -17895,10 +17895,6 @@ defined_text = {
 defined_text = {
 	name = GetStateName_542
 	text = {
-		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
-		localization_key = STATE_542 #Bechuanaland
-	}
-	text = {
 		trigger = {
 			OR = {
 				original_tag = SAF
@@ -17917,6 +17913,10 @@ defined_text = {
 			has_completed_focus = SAF_stellaland_affairs_act
 		}
 		localization_key = STATE_542_BOER #Stellaland
+	}
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_542 #Bechuanaland
 	}
 	text = {
 		trigger = {
@@ -17974,10 +17974,6 @@ defined_text = {
 defined_text = {
 	name = GetStateName_545
 	text = {
-		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
-		localization_key = STATE_545 #Rhodesia
-	}
-	text = {
 		trigger = {
 			OR = {
 				original_tag = SAF
@@ -17986,6 +17982,10 @@ defined_text = {
 			has_completed_focus = SAF_native_republic
 		}
 		localization_key = STATE_545_SOUTH_AFRICAN #Munhumutapa
+	}
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_545 #Rhodesia
 	}
 	text = {
 		trigger = { is_evil_gay_boer = yes }
@@ -23184,10 +23184,6 @@ defined_text = {
 defined_text = {
 	name = GetStateName_719
 	text = {
-		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
-		localization_key = STATE_719 #Natal
-	}
-	text = {
 		trigger = {
 			OR = {
 				original_tag = SAF
@@ -23196,6 +23192,10 @@ defined_text = {
 			has_completed_focus = SAF_native_republic
 		}
 		localization_key = STATE_719_SOUTH_AFRICAN #Zululand
+	}
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_719 #Natal
 	}
 	text = {
 		localization_key = STATE_719 #Natal
@@ -29945,10 +29945,6 @@ defined_text = {
 defined_text = {
 	name = GetStateName_947
 	text = {
-		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
-		localization_key = STATE_947 #Orange FreeSTATE
-	}
-	text = {
 		trigger = {
 			OR = {
 				original_tag = SAF
@@ -29957,6 +29953,10 @@ defined_text = {
 			has_completed_focus = SAF_native_republic
 		}
 		localization_key = STATE_947_SOUTH_AFRICAN #Freistata
+	}
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_947 #Orange FreeSTATE
 	}
 	text = {
 		trigger = { is_english_tag = yes }
@@ -42855,5 +42855,67 @@ defined_text = {
 	}
 	text = {
 		localization_key = STATE_1368 #Mačva
+	}
+}
+defined_text = {
+	name = GetStateName_1369
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_1369 #Gilan
+	}
+	text = {
+		trigger = { is_farsi_speaking_tag = yes }
+		localization_key = STATE_1369_PERSIAN #Gīlān
+	}
+	text = {
+		trigger = { is_russian_speaking_tag = yes }
+		localization_key = STATE_1369_RUSSIAN
+	}
+	text = {
+		localization_key = STATE_1369 #Gilan
+	}
+}
+defined_text = {
+	name = GetStateName_1370
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_1370 #Bushehr
+	}
+	text = {
+		trigger = { is_farsi_speaking_tag = yes }
+		localization_key = STATE_1370_PERSIAN #Būshehr
+	}
+	text = {
+		trigger = { is_russian_speaking_tag = yes }
+		localization_key = STATE_1370_RUSSIAN
+	}
+	text = {
+		trigger = { is_oghuz_turkic_tag = yes }
+		localization_key = STATE_1370_TURKISH
+	}
+	text = {
+		localization_key = STATE_1370 #Bushehr
+	}
+}
+defined_text = {
+	name = GetStateName_1371
+	text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_1371 #Bandar Abbas
+	}
+	text = {
+		trigger = { is_farsi_speaking_tag = yes }
+		localization_key = STATE_1371_PERSIAN #Bandar-e 'Abbās
+	}
+	text = {
+		trigger = { is_russian_speaking_tag = yes }
+		localization_key = STATE_1371_RUSSIAN
+	}
+	text = {
+		trigger = { is_oghuz_turkic_tag = yes }
+		localization_key = STATE_1371_TURKISH
+	}
+	text = {
+		localization_key = STATE_1371 #Bandar Abbas
 	}
 }
