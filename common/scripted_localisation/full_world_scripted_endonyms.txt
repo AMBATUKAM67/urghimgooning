@@ -21,6 +21,16 @@ defined_text = {
 	}
 }
 defined_text = {
+    name = GetStateName_1478
+    text = {
+		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
+		localization_key = STATE_1478
+	}
+    text = {
+		localization_key = STATE_1478
+	}
+}
+defined_text = {
     name = GetStateName_1369
     text = {
 		trigger = { NOT = { has_global_flag = allowrenaming_flag } }
