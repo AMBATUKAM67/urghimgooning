@@ -2036,6 +2036,10 @@ is_evil_gay_boer = {
 	has_completed_focus = SAF_proclaim_the_republic
 	has_cosmetic_tag = SAF_republic
 }
+is_larp_larp_larp_sahuring = {
+	original_tag = MLT
+	has_idea = MLT_latin_lan
+}
 #################
 is_german_imposed_tag = { 
 	AND = {

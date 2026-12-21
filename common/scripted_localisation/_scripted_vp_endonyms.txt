@@ -3242,6 +3242,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_792_HUNGARIAN
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_792_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_792
 	}
 }
@@ -3279,6 +3283,10 @@ defined_text = {
 	text = {
 		trigger = { is_basque = yes }
 		localization_key = VICTORY_POINTS_819_BASQUE
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_819_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_819
@@ -3475,6 +3483,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_883_BASQUE
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_883_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_883
 	}
 }
@@ -3535,6 +3547,10 @@ defined_text = {
 	text = {
 		trigger = { is_basque = yes }
 		localization_key = VICTORY_POINTS_910_BASQUE
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_910_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_910
@@ -4302,6 +4318,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_1065_HUNGARIAN
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_1065_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_1065
 	}
 }
@@ -4466,6 +4486,10 @@ defined_text = {
 	text = {
 		trigger = { is_hungarian_speaking_tag = yes }
 		localization_key = VICTORY_POINTS_1086_HUNGARIAN
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_1086_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_1086
@@ -12528,6 +12552,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_3958_BASQUE
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_3958_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_3958
 	}
 }
@@ -12810,6 +12838,10 @@ defined_text = {
 	text = {
 		trigger = { is_german_speaking_tag = yes }
 		localization_key = VICTORY_POINTS_4014_GERMAN
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_4014_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_4014
@@ -13401,6 +13433,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_4159_GREEK
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_4159_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_4159
 	}
 }
@@ -13595,6 +13631,10 @@ defined_text = {
 	text = {
 		trigger = { is_hungarian_speaking_tag = yes }
 		localization_key = VICTORY_POINTS_4206_HUNGARIAN
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_4206_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_4206
@@ -20301,6 +20341,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_6606_CZECH
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_6606_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_6606
 	}
 }
@@ -21464,6 +21508,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_6793_GREEK
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_6793_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_6793
 	}
 }
@@ -21542,6 +21590,10 @@ defined_text = {
 	text = {
 		trigger = { is_greek_tag = yes }
 		localization_key = VICTORY_POINTS_6831_GREEK
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_6831_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_6831
@@ -21694,6 +21746,10 @@ defined_text = {
 	text = {
 		trigger = { is_greek_tag = yes }
 		localization_key = VICTORY_POINTS_6862_GREEK
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_6862_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_6862 
@@ -22115,6 +22171,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_6946_GREEK
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_6946_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_6946
 	}
 }
@@ -22191,6 +22251,10 @@ defined_text = {
 	text = {
 		trigger = { is_basque = yes }
 		localization_key = VICTORY_POINTS_6973_BASQUE
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_6973_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_6973
@@ -23031,6 +23095,10 @@ defined_text = {
 			}
 		}
 		localization_key = VICTORY_POINTS_7151_GREEK
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_7151_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_7151
@@ -30913,6 +30981,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_9750_GREEK
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_9750_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_9750
 	}
 }
@@ -31169,6 +31241,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_9784_GREEK
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_9784_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_9784
 	}
 }
@@ -31223,6 +31299,10 @@ defined_text = {
 	text = {
 		trigger = { is_greek_tag = yes }
 		localization_key = VICTORY_POINTS_9794_GREEK
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_9794_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_9794
@@ -31818,6 +31898,7 @@ defined_text = {
 					is_french_speaking_tag = no
 				}
 				is_albanian = yes
+				is_larp_larp_larp_sahuring = yes
 			}
 		}
 		localization_key = VICTORY_POINTS_9904_ITALIAN
@@ -31875,6 +31956,10 @@ defined_text = {
 	text = {
 		trigger = { is_basque = yes }
 		localization_key = VICTORY_POINTS_9907_BASQUE
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_9907_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_9907
@@ -32342,6 +32427,10 @@ defined_text = {
 	text = {
 		trigger = { is_basque = yes }
 		localization_key = VICTORY_POINTS_9990_BASQUE
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_9990_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_9990
@@ -32851,6 +32940,10 @@ defined_text = {
 	text = {
 		trigger = { is_greek_tag = yes }
 		localization_key = VICTORY_POINTS_10074_GREEK
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_10074_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_10074
@@ -40503,6 +40596,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_11833_GREEK
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_11833_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_11833
 	}
 }
@@ -40565,6 +40662,10 @@ defined_text = {
 	text = {
 		trigger = { is_greek_tag = yes }
 		localization_key = VICTORY_POINTS_11837_GREEK
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_11837_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_11837
@@ -40637,6 +40738,10 @@ defined_text = {
 	text = {
 		trigger = { is_basque = yes }
 		localization_key = VICTORY_POINTS_11846_BASQUE
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_11846_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_11846
@@ -41580,8 +41685,8 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			 is_russian_speaking_tag = yes 
-			 is_albanian = yes
+			is_russian_speaking_tag = yes 
+			is_albanian = yes
 		}
 		localization_key = VICTORY_POINTS_11998_RUSSIAN
 	}
@@ -41592,6 +41697,10 @@ defined_text = {
 	text = {
 		trigger = { is_greek_tag = yes }
 		localization_key = VICTORY_POINTS_11998_GREEK
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_11998_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_11998
@@ -41682,6 +41791,10 @@ defined_text = {
 	text = {
 		trigger = { is_basque = yes }
 		localization_key = VICTORY_POINTS_12003_BASQUE
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_12003_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_12003
@@ -57776,6 +57889,10 @@ defined_text = {
 		localization_key = VICTORY_POINTS_9924_GREEK
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_9924_GAYLARP
+	}
+	text = {
 		localization_key = VICTORY_POINTS_9924
 	}
 }
@@ -62459,6 +62576,10 @@ defined_text = {
 	text = {
 		trigger = { is_greek_tag = yes }
 		localization_key = VICTORY_POINTS_14610_GREEK
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = VICTORY_POINTS_14610_GAYLARP
 	}
 	text = {
 		localization_key = VICTORY_POINTS_14610
