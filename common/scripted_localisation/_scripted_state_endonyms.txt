@@ -306,6 +306,10 @@ defined_text = {
 		localization_key = STATE_7_CHINESE
 	}
 	text = {
+		trigger = { is_czechoslovak_tag = yes }
+		localization_key = STATE_7_CZECH
+	}
+	text = {
 		localization_key = STATE_7 #Holland
 	}
 }
@@ -711,6 +715,10 @@ defined_text = {
 	text = {
 		trigger = { is_using_creole = yes }
 		localization_key = STATE_16_CREOLE
+	}
+	text = {
+		trigger = { is_czechoslovak_tag = yes }
+		localization_key = STATE_16_CZECH
 	}
 	text = {
 		localization_key = STATE_16 #Île de France
@@ -1509,6 +1517,10 @@ defined_text = {
 		localization_key = STATE_36_CHINESE
 	}
 	text = {
+		trigger = { is_czechoslovak_tag = yes }
+		localization_key = STATE_36_CZECH
+	}
+	text = {
 		localization_key = STATE_36 #Frisia
 	}
 }
@@ -1905,6 +1917,10 @@ defined_text = {
 		localization_key = STATE_47_SERBIAN
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_47_GAYLARP
+	}
+	text = {
 		localization_key = STATE_47 #Central Greece
 	}
 }
@@ -1975,6 +1991,10 @@ defined_text = {
 	text = {
 		trigger = { is_greek_tag = yes }
 		localization_key = STATE_49_GREEK
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_49_GAYLARP
 	}
 	text = {
 		localization_key = STATE_49 #Ankara
@@ -4155,6 +4175,10 @@ defined_text = {
 		localization_key = STATE_103_ITALIAN #Carnaro
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_103_GAYLARP
+	}
+	text = {
 		localization_key = STATE_103 #Rijeka
 	}
 }
@@ -4241,6 +4265,10 @@ defined_text = {
 	text = {
 		trigger = { is_hungarian_speaking_tag = yes }
 		localization_key = STATE_105_HUNGARIAN
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_105_GAYLARP
 	}
 	text = {
 		localization_key = STATE_105 #Montenegro
@@ -6161,6 +6189,10 @@ defined_text = {
 		localization_key = STATE_163_ITALIAN #Dalmazia
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_163_GAYLARP
+	}
+	text = {
 		localization_key = STATE_163 #Dalmatia
 	}
 }
@@ -6898,6 +6930,10 @@ defined_text = {
 		localization_key = STATE_184_SERBIAN
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_184_GAYLARP
+	}
+	text = {
 		localization_key = STATE_184 #Western Thrace
 	}
 }
@@ -7007,6 +7043,10 @@ defined_text = {
 	text = {
 		trigger = { is_german_speaking_tag = yes }
 		localization_key = STATE_187_GERMAN
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_187_GAYLARP
 	}
 	text = {
 		localization_key = STATE_187 #Aegean Islands
@@ -7836,10 +7876,6 @@ defined_text = {
 	text = {
 		trigger = { is_german_speaking_tag = yes }
 		localization_key = STATE_207_GERMAN
-	}
-	text = {
-		trigger = { is_czechoslovak_tag = yes }
-		localization_key = STATE_207_CZECH
 	}
 	text = {
 		localization_key = STATE_207 #Braslav
@@ -12073,6 +12109,10 @@ defined_text = {
 		localization_key = STATE_345_GREEK
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_345_GAYLARP
+	}
+	text = {
 		localization_key = STATE_345 #Sivas
 	}
 }
@@ -12223,6 +12263,10 @@ defined_text = {
 		localization_key = STATE_350_RUSSIAN
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_350_GAYLARP
+	}
+	text = {
 		localization_key = STATE_350 #Diyarbakir
 	}
 }
@@ -12289,6 +12333,10 @@ defined_text = {
 		localization_key = STATE_352_ARABIC
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_352_GAYLARP
+	}
+	text = {
 		localization_key = STATE_352 #Van
 	}
 }
@@ -12353,6 +12401,10 @@ defined_text = {
 		localization_key = STATE_354_GERMAN
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_354_GAYLARP
+	}
+	text = {
 		localization_key = STATE_354 #Erzurum
 	}
 }
@@ -12387,6 +12439,10 @@ defined_text = {
 		localization_key = STATE_355_RUSSIAN
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_355_GAYLARP
+	}
+	text = {
 		localization_key = STATE_355 #Trebizond
 	}
 }
@@ -12403,6 +12459,10 @@ defined_text = {
 	text = {
 		trigger = { is_greek_tag = yes }
 		localization_key = STATE_356_GREEK
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_356_GAYLARP
 	}
 	text = {
 		localization_key = STATE_356 #Kastamonu
@@ -23676,6 +23736,10 @@ defined_text = {
 		localization_key = STATE_731_CZECH
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_731_GAYLARP
+	}
+	text = {
 		localization_key = STATE_731 #Western Macedonia
 	}
 }
@@ -24543,6 +24607,10 @@ defined_text = {
 		localization_key = STATE_758_SERBIAN
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_758_GAYLARP
+	}
+	text = {
 		localization_key = STATE_758 #Ionian Islands
 	}
 }
@@ -24932,6 +25000,10 @@ defined_text = {
 		localization_key = STATE_768_SERBIAN
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_768_GAYLARP
+	}
+	text = {
 		localization_key = STATE_768 #Thessaly
 	}
 }
@@ -24972,6 +25044,10 @@ defined_text = {
 	text = {
 		trigger = { is_czechoslovak_tag = yes }
 		localization_key = STATE_769_CZECH
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_769_GAYLARP
 	}
 	text = {
 		localization_key = STATE_769 #Eastern Macedonia
@@ -27961,6 +28037,10 @@ defined_text = {
 		localization_key = STATE_866_CHINESE
 	}
 	text = {
+		trigger = { is_czechoslovak_tag = yes }
+		localization_key = STATE_866_CZECH
+	}
+	text = {
 		localization_key = STATE_866 #Guelders
 	}
 }
@@ -30931,6 +31011,10 @@ defined_text = {
 		localization_key = STATE_979_CHINESE
 	}
 	text = {
+		trigger = { is_czechoslovak_tag = yes }
+		localization_key = STATE_979_CZECH
+	}
+	text = {
 		localization_key = STATE_979 #Westerscheldt
 	}
 }
@@ -31587,6 +31671,10 @@ defined_text = {
 	text = {
 		trigger = { is_german_speaking_tag = yes }
 		localization_key = STATE_1001_GERMAN
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_1001_GAYLARP
 	}
 	text = {
 		localization_key = STATE_1001 #Lazistan
@@ -33867,6 +33955,10 @@ defined_text = {
 		localization_key = STATE_1076_SERBIAN
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_1076_GAYLARP
+	}
+	text = {
 		localization_key = STATE_1076 #Veria
 	}
 }
@@ -34177,6 +34269,10 @@ defined_text = {
 	text = {
 		trigger = { is_polish_speaking_tag = yes }
 		localization_key = STATE_1087_POLISH
+	}
+	text = {
+		trigger = { is_czechoslovak_tag = yes }
+		localization_key = STATE_1087_CZECH
 	}
 	text = {
 		localization_key = STATE_1087 #Mogilev
@@ -34558,6 +34654,10 @@ defined_text = {
 		localization_key = STATE_1098_GREEK
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_1098_GAYLARP
+	}
+	text = {
 		localization_key = STATE_1098 #Namaqualand
 	}
 }
@@ -34587,6 +34687,14 @@ defined_text = {
 			}
 		}
 		localization_key = STATE_1099_BULGARIAN
+	}
+	text = {
+		trigger = { is_italian_speaking_tag = yes }
+		localization_key = STATE_1099_ITALIAN
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_1099_GAYLARP
 	}
 	text = {
 		localization_key = STATE_1099
@@ -34834,6 +34942,10 @@ defined_text = {
 	text = {
 		trigger = { is_czechoslovak_tag = yes }
 		localization_key = STATE_1105_CZECH
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_1105_GAYLARP
 	}
 	text = {
 		localization_key = STATE_1105
@@ -40287,6 +40399,10 @@ defined_text = {
 		localization_key = STATE_1270_CZECH
 	}
 	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_1270_GAYLARP
+	}
+	text = {
 		localization_key = STATE_1270
 	}
 }
@@ -43084,6 +43200,10 @@ defined_text = {
 			}
 		}
 		localization_key = STATE_1367_GREEK
+	}
+	text = {
+		trigger = { is_larp_larp_larp_sahuring = yes }
+		localization_key = STATE_1367_GAYLARP
 	}
 	text = {
 		localization_key = STATE_1367 #Zadar
