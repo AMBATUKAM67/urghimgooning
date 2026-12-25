@@ -240,6 +240,7 @@ is_dutch_tag = {
 			tag = HOL
 			tag = FLN
 			tag = DEI
+			is_dutch_imposed = yes
 		}
 		AND = {
 			is_russian_imposed_tag = no
@@ -629,6 +630,7 @@ is_polish_speaking_tag = {
 		AND = {
 			is_polish_tag = yes
 			NOT = {
+				has_completed_focus = PLC_lithuania_first
 				AND = {
 					OR = {
 						original_tag = KRK
@@ -912,7 +914,13 @@ is_latvia = {
 	}
 }
 is_lithuania = {
-	original_tag = LIT
+	OR = {
+		original_tag = LIT
+		AND = {
+			original_tag = POL
+			has_completed_focus = PLC_lithuania_first
+		}
+	}
 	AND = {
 		is_german_imposed_tag = no
 		is_russian_imposed_tag = no
@@ -2216,6 +2224,10 @@ is_armenian_imposed = {
 is_creole_imposed = {
 	is_subject = yes
 	overlord = { is_using_creole = yes }
+}
+is_dutch_imposed = {
+	is_subject = yes
+	overlord = { is_dutch_tag = yes }
 }
 is_english_imposed_tag = {
 	AND = {
